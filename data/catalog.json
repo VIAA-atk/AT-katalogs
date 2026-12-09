@@ -655,7 +655,7 @@
     ],
     "type": "programmatura",
     "level": "augsts",
-    "latvian": "Latviešu valoda nav pieejama",
+    "latvian": "Pieejams angļu valodā",
     "whatIs": "Calcularis ir datorizēta, adaptīva matemātikas prasmju apguves programma. Tā analizē izglītojamā atbildes, identificē stiprās puses un grūtības un automātiski pielāgo turpmāko uzdevumu saturu un secību.\nProgramma paredzēta matemātikas pamatprasmju apguvei, tostarp izglītojamajiem ar matemātisko spēju traucējumiem jeb diskalkuliju. Izglītojamais uzdevumus var veikt patstāvīgi, savukārt pedagogs vai vecāks var pārraudzīt progresu.\nKā to var izmantot izglītībā?\nCalcularis galvenokārt paredzēta sākumskolas un pamatskolas jaunāko klašu izglītojamajiem. To var izmantot:\nmatemātikas stundā individuālam darbam;\nspeciālā pedagoga nodarbībās;\npapildu mācību pasākumos;\nindividuālajā izglītības programmas apguves plānā;\nmatemātikas pamatprasmju nostiprināšanai mājās;\nizglītojamā kļūdu un progresa uzraudzībai.\nProgrammas adaptīvā sistēma izvēlas uzdevumus atbilstoši izglītojamā sniegumam. Pedagogs iegūtos datus var izmantot, lai noteiktu prasmes, kurām nepieciešams papildu atbalsts.\nCalcularis neaizstāj pedagoga skaidrojumu un mērķtiecīgu matemātikas mācīšanu. Tā izmantojama kā papildinošs vingrināšanās un individuālā atbalsta rīks.",
     "functions": [
       "Matemātikas pamatprasmju novērtēšana un vingrināšana.",
