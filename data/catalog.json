@@ -538,7 +538,7 @@
     ],
     "type": "programmatura",
     "level": "augsts",
-    "latvian": "Nav pieejams latviešu valodā",
+    "latvian": "Pieejams angļu valodā",
     "whatIs": "Digitālais rūtiņu papīrs ir elektroniska darba vide ar rūtiņu tīklu vai koordinātu plakni, kurā var ievadīt skaitļus un matemātiskas izteiksmes, atzīmēt punktus, vilkt līnijas un veidot ģeometriskas figūras.\n\nGeoGebra ir bezmaksas interaktīva matemātikas platforma, kas apvieno digitālu koordinātu plakni, grafiku veidošanu, ģeometriju, algebru, tabulas, statistiku un citus matemātikas rīkus. Izveidotos objektus var mainīt, pārvietot un savstarpēji sasaistīt.\n\nKā to var izmantot izglītībā?\n\nPirmsskolā un sākumskolā GeoGebra var izmantot pedagoga vadībā skaitļu, figūru, simetrijas, secību, mērījumu un telpisko sakarību vizualizēšanai.\n\n1.–9. klasē izglītojamais var:\n\nievadīt skaitļus un matemātiskas izteiksmes ar tastatūru;\nveidot un pārbaudīt ģeometriskas konstrukcijas;\natzīmēt punktus koordinātu plaknē;\nattēlot funkciju grafikus;\nveidot tabulas, diagrammas un datu attēlojumus;\npētīt, kā viena lieluma maiņa ietekmē citus lielumus;\nsaglabāt un iesniegt digitāli izpildītu darbu.\n\nRīks var palīdzēt izglītojamajiem, kuriem ir grūtības precīzi izvietot ciparus, koordinātas, līnijas vai ģeometriskas figūras uz papīra. Tas var samazināt ar rokrakstu un zīmēšanu saistīto slodzi, ļaujot vairāk uzmanības pievērst matemātiskajam uzdevumam.",
     "functions": [
       "Digitāls rūtiņu tīkls un koordinātu plakne.",
